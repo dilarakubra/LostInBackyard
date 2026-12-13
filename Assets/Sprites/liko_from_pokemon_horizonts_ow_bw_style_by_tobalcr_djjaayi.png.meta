@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 6849153277fefba46a1cbd397dcac257
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1472336529391257356
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_0
+  - first:
+      213: 6402705793129986127
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_1
+  - first:
+      213: -5266016157062121731
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_2
+  - first:
+      213: 3498901778322365925
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_3
+  - first:
+      213: 4415250954308676645
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_4
+  - first:
+      213: 1594731397604038333
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_5
+  - first:
+      213: -1686361190331449430
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_6
+  - first:
+      213: -351997020992456639
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_7
+  - first:
+      213: -6632201514707954349
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_8
+  - first:
+      213: -5610111164942338542
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_9
+  - first:
+      213: -6441054558351530138
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_10
+  - first:
+      213: -1644320992077983247
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_11
+  - first:
+      213: -335023985562321433
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_12
+  - first:
+      213: 7596794402822861079
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_13
+  - first:
+      213: -7290141166604426806
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_14
+  - first:
+      213: -4917860892271446303
+    second: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 193
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c078230d54ace6410800000000000000
+      internalID: 1472336529391257356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 191
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4839d0fefafad850800000000000000
+      internalID: 6402705793129986127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_2
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 193
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df638d8a43a5be6b0800000000000000
+      internalID: -5266016157062121731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_3
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 191
+        width: 34
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed13e021a89e8030800000000000000
+      internalID: 3498901778322365925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_4
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 129
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ce5c5995f164d30800000000000000
+      internalID: 4415250954308676645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_5
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 129
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6d952c1cf912610800000000000000
+      internalID: 1594731397604038333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_6
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 129
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaff94f9e67d898e0800000000000000
+      internalID: -1686361190331449430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_7
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 129
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148bfb903947d1bf0800000000000000
+      internalID: -351997020992456639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_8
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 65
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 355560d7cdfa5f3a0800000000000000
+      internalID: -6632201514707954349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_9
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 65
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216b82f7e91e422b0800000000000000
+      internalID: -5610111164942338542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_10
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 65
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667eb8e5107cc96a0800000000000000
+      internalID: -6441054558351530138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_11
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 65
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1597a05c23e29e0800000000000000
+      internalID: -1644320992077983247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_12
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ed725dc571c95bf0800000000000000
+      internalID: -335023985562321433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_13
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711bee3824c3d6960800000000000000
+      internalID: 7596794402822861079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_14
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1
+        width: 38
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1671adb3734da90800000000000000
+      internalID: -7290141166604426806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_15
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 0
+        width: 34
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6ff5d039f30cbb0800000000000000
+      internalID: -4917860892271446303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_0: 1472336529391257356
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_1: 6402705793129986127
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_10: -6441054558351530138
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_11: -1644320992077983247
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_12: -335023985562321433
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_13: 7596794402822861079
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_14: -7290141166604426806
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_15: -4917860892271446303
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_2: -5266016157062121731
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_3: 3498901778322365925
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_4: 4415250954308676645
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_5: 1594731397604038333
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_6: -1686361190331449430
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_7: -351997020992456639
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_8: -6632201514707954349
+      liko_from_pokemon_horizonts_ow_bw_style_by_tobalcr_djjaayi_9: -5610111164942338542
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
